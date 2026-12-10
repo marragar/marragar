@@ -3,7 +3,7 @@
 Estudiante de último año del **Grado en Ingeniería Informática** en la Universidad de León. Me interesa todo lo relacionado con Machine Learning, Ciencia de datos, análisis estadístico aplicado, sistemas basados en LLMs, bases de datos, NLP, algoritmos genéticos y redes neuronales (incluida su implementación desde cero).
  
 - En mi último año de carrera, centrado en acabarla
-- Cómo contactarme: *[añade aquí tu email / LinkedIn]*
+- Cómo contactarme: [LinkedIn](https://www.linkedin.com/in/marco-ramos-garcia-ab4b80398)
 ---
  
 ### Stack y herramientas
