@@ -34,7 +34,7 @@ Servidor MCP con 47 herramientas para que un agente (Claude Code, OpenCode, Anti
 #### [AnomalIA](https://github.com/marragar/ProyectoDeteccionAnomalias) — Detección de anomalías en piezas industriales
 **[Probar la demo en el navegador](https://marragar.github.io/ProyectoDeteccionAnomalias/)**
 
-Proyecto en grupo para un reto de Antolin y el clúster FACYL. Cuatro redes con transfer learning deciden si una pieza tiene un defecto y PatchCore señala dónde. Con 400 imágenes originales y aumento de datos, fue el único proyecto que acertó las 10 imágenes nuevas de la prueba final. Me encargué de los modelos: entrenamiento, alineación de las piezas y combinación de las predicciones.
+**Proyecto ganador del reto Antolin-FACYL 2025**, hecho en grupo. Cuatro redes con transfer learning deciden si una pieza tiene un defecto y PatchCore señala dónde. Con 400 imágenes originales y aumento de datos, fue el único proyecto que acertó las 10 imágenes nuevas de la prueba final. Me encargué de los modelos: entrenamiento, alineación de las piezas y combinación de las predicciones.
 `Python` · `TensorFlow` · `PyTorch` · `anomalib` · `OpenCV` · `Visión artificial`
  
 #### [¿Financiación justa?](https://github.com/marragar/TrabajoInvestigacionCienciaDatos) — Análisis estadístico de subvenciones a la investigación en Castilla y León (BOCYL)
