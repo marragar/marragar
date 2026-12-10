@@ -31,9 +31,11 @@ Ollama, Google Gemini API, embeddings multilingües, RAG
 Servidor MCP con 47 herramientas para que un agente (Claude Code, OpenCode, Antigravity...) controle el DAW REAPER: pistas, mezcla, MIDI, plugins, automatización y análisis de audio (LUFS aproximados, espectro, imagen estéreo). Se comunica con REAPER mediante un bridge en Lua sin dependencias.
 `Python` · `MCP` · `Lua` · `NumPy` · `Audio DSP`
 
-#### [AnomalIA](https://github.com/marragar/ProyectoDeteccionAnomalias) — Detección de anomalías en piezas de plástico
-Sistema de detección de anomalías sobre imágenes de piezas de plástico mediante transfer learning (congelando capas), comparando varias arquitecturas típicas de redes preentrenadas hasta seleccionar la de mejor rendimiento.
-`Python` · `PyTorch` / `TensorFlow` · `Visión artificial`
+#### [AnomalIA](https://github.com/marragar/ProyectoDeteccionAnomalias) — Detección de anomalías en piezas industriales
+**[Probar la demo en el navegador](https://marragar.github.io/ProyectoDeteccionAnomalias/)**
+
+Proyecto en grupo para un reto de Antolin y el clúster FACYL. Cuatro redes con transfer learning deciden si una pieza tiene un defecto y PatchCore señala dónde. Con 400 imágenes originales y aumento de datos, fue el único proyecto que acertó las 10 imágenes nuevas de la prueba final. Me encargué de los modelos: entrenamiento, alineación de las piezas y combinación de las predicciones.
+`Python` · `TensorFlow` · `PyTorch` · `anomalib` · `OpenCV` · `Visión artificial`
  
 #### [¿Financiación justa?](https://github.com/marragar/TrabajoInvestigacionCienciaDatos) — Análisis estadístico de subvenciones a la investigación en Castilla y León (BOCYL)
 Pipeline completo de datos sobre convocatorias oficiales de ayudas a la investigación: extracción y estructuración de datos de fuentes oficiales, almacenamiento en MongoDB y análisis estadístico avanzado (pruebas de independencia, ANOVA, regresión logística) para estudiar patrones de concesión de ayudas en función de variables como género, rama de conocimiento y centro de investigación, cubriendo más de una década de datos históricos (2010–2025) de cinco instituciones públicas. El trabajo completo, con resultados y conclusiones, está disponible en el propio repositorio.
