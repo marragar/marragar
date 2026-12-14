@@ -39,7 +39,7 @@ Construyo cosas con machine learning, datos y agentes de IA.
 <a href="https://marragar.github.io/ProyectoDeteccionAnomalias/"><img src="img/anomalia.webp" alt="Una pieza industrial y su mapa de calor con el defecto marcado en rojo" width="600"></a>
 
 - Decide si una pieza industrial es normal o defectuosa y marca el defecto con un mapa de calor.
-- Solo había 400 imágenes para entrenar, y en la prueba final fue el único proyecto que acertó las 10 piezas nuevas.
+- Solo había 424 imágenes para entrenar (120 con defecto), y en la prueba final fue el único proyecto que acertó las 10 piezas nuevas.
 - Proyecto en grupo: mi parte fueron los modelos, la alineación de las piezas y la combinación de las predicciones.
 - **[Probar la demo](https://marragar.github.io/ProyectoDeteccionAnomalias/)**
 - `Python` `TensorFlow` `PyTorch` `PatchCore` `OpenCV`
