@@ -44,13 +44,14 @@ Construyo cosas con machine learning, datos y agentes de IA.
 - **[Probar la demo](https://marragar.github.io/ProyectoDeteccionAnomalias/)**
 - `Python` `TensorFlow` `PyTorch` `PatchCore` `OpenCV`
 
-### **2. [ReaperMCP](https://github.com/marragar/ReaperMCP)** · Un agente de IA que mezcla en REAPER
+### **2. [ReaperMCP](https://marragar.github.io/mezcla-ia/)** · Un agente de IA que mezcla en REAPER
 
-<a href="https://github.com/marragar/ReaperMCP"><img src="img/reaper.svg" alt="Un agente da órdenes a REAPER y las pistas de la mezcla responden" width="600"></a>
+<a href="https://marragar.github.io/mezcla-ia/"><img src="img/reaper.svg" alt="Un agente da órdenes a REAPER y las pistas de la mezcla responden" width="600"></a>
 
 - Servidor MCP para que Claude Code, OpenCode o Antigravity controlen el DAW REAPER: pistas, plugins, MIDI y automatización.
 - Analiza el audio (LUFS, espectro, imagen estéreo) para que el agente mezcle midiendo y no a ciegas.
 - Trae una skill que le enseña al agente a mezclar con método y qué plugins gratis usar.
+- [Escucha la demo](https://marragar.github.io/mezcla-ia/): la misma canción sin mezclar y mezclada. El código es privado.
 - `Python` `MCP` `Lua` `NumPy` `DSP`
 
 ### **3. [¿Financiación justa?](https://github.com/marragar/TrabajoInvestigacionCienciaDatos)** · Ayudas a la investigación en Castilla y León
